@@ -1,8 +1,7 @@
 # Introduction
 Name- Vibha
 Address-Hiremath
-
-## Team 8
+https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/2020-08/shutterstock_1731284125_0.jpg?itok=89UrdUt_## Team 8
 ![](https://res.infoq.com/articles/who-is-on-the-team/en/headerimage/who-is-on-the-team-header-1612952290708.jpg)
 
 ### Interest

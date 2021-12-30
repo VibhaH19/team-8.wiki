@@ -6,18 +6,17 @@ Address-Hiremath
 ![](https://res.infoq.com/articles/who-is-on-the-team/en/headerimage/who-is-on-the-team-header-1612952290708.jpg)
 
 ### Interest
-1.Name: Vibha
-
- Listening to music
- Reading novels
-  2.Rakshita
- Dancing
- Listening to music
-3.Vishal
- Playing chess
-4.Prabhu
- Riding 
- Travelling
+* 1.Name: Vibha
+*  Playing chess
+* 4.Prabhu
+*  Riding 
+*  Listening to music
+*  Reading novels
+* 2.Rakshita
+*  Dancing
+*  Listening to music
+* 3.Vishal
+*  Travelling
 ### Team Information
 |sl.no|Student name|Address|
 |_____|____________|_______|
